@@ -1,13 +1,15 @@
+# Product Central Reference Architecture Templates
+
 Welcome to the Product Central Reference Architecture Templates wiki. This space is designed to provide comprehensive guidance and resources for contributors and users of Product Central's reference architecture templates.
 
 ## Overview
 
-Product Central provides a set of reference architecture templates to help developers and teams streamline the development and deployment of their applications. These templates offer best practices, standardized structures, and ready-to-use components, ensuring consistency and quality across projects.
+Product Central provides a set of reference architecture / golden path templates to help developers and teams streamline the development and deployment of their applications. These templates offer best practices, standardized structures, and ready-to-use components, ensuring consistency and quality across projects.
 
 ## Getting Started
 
 ### Key Sections
-1. **Introduction**: Learn about Product Central, its mission, and the benefits of using reference architecture templates.
+1. **Introduction**: Learn about Product Central, its mission, and the benefits of using reference architecture / golden path templates.
 2. **Contributing**: Detailed guidelines on how to contribute to the repository, including forking, cloning, creating content, and raising pull requests.
 3. **Templates**: Explore the various templates available, their use cases, and detailed documentation.
 4. **Documentation**: Access comprehensive documentation on each template, including TechDocs and Architectural Decision Records (ADRs).
@@ -15,7 +17,25 @@ Product Central provides a set of reference architecture templates to help devel
 
 ## Introduction
 
-Product Central aims to standardize and simplify the development process by providing reference architecture templates that embody best practices and scalable solutions. These templates help teams accelerate their projects and ensure they are built on robust, well-defined foundations.
+Product Central aims to standardize and simplify the development process by providing reference architecture / golden path templates that embody best practices and scalable solutions. These templates help teams accelerate their projects and ensure they are built on robust, well-defined foundations.
+
+### Reference Architecture
+
+Reference architecture serves as a blueprint for designing and implementing systems. It encapsulates best practices, guidelines, and standardized components to create a robust and scalable architecture. 
+
+#### Benefits of Reference Architecture:
+- **Guidance**: Provides clear guidelines on the structure and components of the system.
+- **Reusability**: Components and patterns can be reused across different projects, saving time and effort.
+- **Quality**: Ensures that the system adheres to best practices and industry standards.
+
+### The Golden Path
+
+In the context of software development, the "Golden Path" refers to a set of pre-defined, opinionated guidelines and tools that provide a streamlined and efficient way for developers to build and deploy applications. By following the Golden Path, developers can focus on delivering value rather than spending time on setup and configuration.
+
+#### Highlights of the Golden Path:
+- **Standardization**: By following a consistent set of practices, teams can ensure that applications are built in a predictable and reliable manner.
+- **Efficiency**: Pre-defined templates and tools reduce the time required to get started with new projects.
+- **Scalability**: Standardized practices ensure that applications can scale seamlessly as they grow.
 
 ### Benefits of Using Product Central Templates
 - **Consistency**: Maintain a consistent structure across projects.
@@ -44,7 +64,7 @@ Documentation is key to understanding and effectively using our templates. Each 
 
 ## Support
 
-Need help? Reach out to Product Central Team and we are happy to assist you!
+Need help? Reach out to the Product Central Team and we are happy to assist you!
 
 ## Contact Us
 
