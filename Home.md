@@ -1,6 +1,4 @@
-# Product Central Reference Architecture Templates
-
-Welcome to the Product Central Reference Architecture Templates wiki. This space is designed to provide comprehensive guidance and resources for contributors and users of Product Central's reference architecture templates.
+Welcome to the Product Central Architecture wiki. This space is designed to provide comprehensive guidance and resources for contributors and users of Product Central's reference architecture / golden path templates.
 
 ## Overview
 
