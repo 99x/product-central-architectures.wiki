@@ -296,6 +296,3 @@ To test the scaffolder of the template, login to Product Central application, go
 The contribution process is completed once your PR is merged into the main branch of the `99x/product-central-architectures` repository.
 
 By following these steps, you can ensure a smooth contribution process that aligns with the standards and practices of Product Central. Your contributions are valuable and appreciated in enhancing the overall architecture templates.
-
-
-For any questions or further assistance, please reach out to the @Adri or @Keshav. Happy contributing!
