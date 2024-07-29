@@ -43,7 +43,7 @@ In the context of software development, the "Golden Path" refers to a set of pre
 
 ## Contributing
 
-Interested in contributing? Visit our [Contributing Guide](Contributing) to learn how you can add value to our repository. Whether you’re improving existing templates or creating new ones, your contributions are welcome and valued.
+Interested in contributing? Visit our [Contributing Guide](https://github.com/99x/product-central-architectures/wiki/Contributing-to-Product-Central-Reference-Architecture-Templates) to learn how you can add value to our repository. Whether you’re improving existing templates or creating new ones, your contributions are welcome and valued.
 
 ## Templates
 
