@@ -26,7 +26,7 @@ This intent-based statement precisely articulates the objective, desired outcome
 6. **Get Feedback and Iterate**: Share the prototype and documentation with your developers to gather feedback. Use this feedback to refine the reference architecture and update the documentation until a final version is reached.
 7. **Deploy to Product Central**: Once ready, deploy the reference architecture to Product Central as a template or guided walkthrough. Developers can use it to create workload specifications, which can be passed to the platform to provision the necessary resources.
 
-<img height="1000" width="1200" alt="Steps to creating RA" src="https://github.com/user-attachments/assets/ec898d9f-fa72-43f3-8842-20468da67d0a">
+<img height="750" width="750" alt="Steps to creating RA" src="https://github.com/user-attachments/assets/ec898d9f-fa72-43f3-8842-20468da67d0a">
 
 
 # Considerations While Building Reference Architectures
