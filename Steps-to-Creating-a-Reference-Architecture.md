@@ -2,7 +2,7 @@
 
 Before embarking on your journey of creating a reference architecture, it’s important to completely understand the development process. This includes knowing what tools are involved, all necessary processes, and the steps that follow. Without this understanding, it’ll be difficult to create a standardized path.
 
-#### Intent-Based Creation
+**Intent-Based Creation**
 
 There are different ways to create a reference architecture, and the approach we’ll discuss is “intent-based.” This approach involves articulating the intention in a structured format from a developer’s point of view in the following way:
 
