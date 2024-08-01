@@ -1,4 +1,24 @@
-1. **Define Goals**: Understand the end goal of your reference architecture. What do you want to achieve? For instance, we aimed to deploy a Node.js, MongoDB application to Kubernetes using Jenkins.
+#### Introduction
+
+Before embarking on your journey of creating a reference architecture, it’s important to completely understand the development process. This includes knowing what tools are involved, all necessary processes, and the steps that follow. Without this understanding, it’ll be difficult to create a standardized path.
+
+#### Intent-Based Creation
+
+There are different ways to create a reference architecture, and the approach we’ll discuss is “intent-based.” This approach involves articulating the intention in a structured format from a developer’s point of view in the following way:
+
+“I want to [verb][adjective][noun]”
+
+For example:
+
+“I want to deploy a scalable Node.js, MongoDB application on Kubernetes.”
+
+This intent-based statement precisely articulates the objective, desired outcome, and specific technologies for deploying a scalable web application. It’s a foundational step towards outlining a standardized reference architecture and leads to the next stages of building your reference architecture.
+
+---
+
+### Steps
+
+1. **Define Goals**: Understand the end goal of your reference architecture. What do you want to achieve? For instance, we aimed to deploy a Node.js, MongoDB application to Kubernetes using Jenkins. For instance, aim to deploy a Node.js, MongoDB application to Kubernetes using Jenkins.
 2. **Choose Your Tools**: Engage with your end users (developers) to understand the tools they use daily. Decide on containerization tools like Docker, orchestration tools like Kubernetes, and CI/CD tools like Jenkins.
 3. **Research Best Practices**: Research industry standards and best practices for using the chosen tools and processes. Gather insights on optimal practices for developing, testing, and deploying applications.
 4. **Create a Prototype**: Using the gathered tools and best practices, create an initial version of the reference architecture. This could involve building a simplified version of the deployment process, setting up basic configurations, and testing the workflow.
