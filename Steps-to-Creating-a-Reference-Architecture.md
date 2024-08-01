@@ -1,4 +1,4 @@
-#### Introduction
+# Introduction
 
 Before embarking on your journey of creating a reference architecture, it’s important to completely understand the development process. This includes knowing what tools are involved, all necessary processes, and the steps that follow. Without this understanding, it’ll be difficult to create a standardized path.
 
@@ -16,7 +16,7 @@ This intent-based statement precisely articulates the objective, desired outcome
 
 ---
 
-### Steps
+# Steps
 
 1. **Define Goals**: Understand the end goal of your reference architecture. What do you want to achieve? For instance, we aimed to deploy a Node.js, MongoDB application to Kubernetes using Jenkins. For instance, aim to deploy a Node.js, MongoDB application to Kubernetes using Jenkins.
 2. **Choose Your Tools**: Engage with your end users (developers) to understand the tools they use daily. Decide on containerization tools like Docker, orchestration tools like Kubernetes, and CI/CD tools like Jenkins.
@@ -29,7 +29,7 @@ This intent-based statement precisely articulates the objective, desired outcome
 <img height="1000" width="1200" alt="Steps to creating RA" src="https://github.com/user-attachments/assets/ec898d9f-fa72-43f3-8842-20468da67d0a">
 
 
-### Considerations While Building Reference Architectures
+# Considerations While Building Reference Architectures
 
 1. **Long-Term View**: Building a reference architecture is like developing a city's infrastructure. It's essential to take a long-term view rather than focusing on immediate needs.
    - Avoid building for day one. Developers often enhance existing services rather than build new ones. Therefore, focus on creating paths for day two operations, such as integrating additional features, security, and testing.
