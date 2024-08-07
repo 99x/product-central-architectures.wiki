@@ -52,4 +52,6 @@ By following this structure and these tips, we can write efficient, well-organiz
 
 ### References
 
-1. https://learn.microsoft.com/en-us/azure/architecture/example-scenario/apps/saas-starter-web-app
+1. https://learn.microsoft.com/en-us/azure/architecture/browse
+2. https://aws.amazon.com/architecture/reference-architecture-diagrams
+3. https://cloud.google.com/blog/products/application-development/13-popular-application-architectures-for-google-cloud
