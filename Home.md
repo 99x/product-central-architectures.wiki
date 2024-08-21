@@ -42,8 +42,8 @@ Our repository includes a variety of templates tailored for different use cases.
 
 Explore our templates:
 - **[AWS Fullstack App](https://github.com/99x/product-central-architectures/tree/main/architectures/github/aws-fullstack-app)**
+- **[99x Design System](https://github.com/99x/product-central-architectures/tree/main/architectures/github/99x-design-system)**
 - **[Product Central on AWS](https://github.com/99x/product-central-architectures/tree/main/architectures/github/pdp-aws)**
-- **[Data Analytics Stack](https://github.com/99x/product-central-architectures/tree/main/architectures/github/n8n-hasura-metabase-template)**
 
 ## Documentation
 
